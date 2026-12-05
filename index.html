@@ -3,112 +3,258 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AirReader - 端末に優しい漫画リーダー。インポート不要で直接読める、容量を圧迫しない快適な読書体験。">
-    <title>AirReader - 端末に優しい漫画リーダー</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <meta name="description" content="AirReader - ZIP・CBZ・RAR・CBR・7z・CB7・PDFを解凍不要でそのまま開ける、高速・省ストレージなiPhone / iPad向けコミック＆ドキュメントリーダー。">
+    <title>AirReader - 解凍不要のコミック＆ドキュメントリーダー</title>
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="apple-touch-icon" href="assets/app-icon.png">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
     <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
 
     <header class="masthead">
-        <div class="container masthead__inner">
-            <a href="index.html" class="masthead__logo">AirReader<span>for iPhone &amp; iPad</span></a>
-            <a href="https://apps.apple.com/jp/app/airreader-%E8%A7%A3%E5%87%8D%E4%B8%8D%E8%A6%81%E3%81%AEzip-pdf%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6789732804" class="status-badge" target="_blank" rel="noopener">App Storeで見る</a>
+        <div class="masthead__bar">
+            <a href="index.html" class="masthead__brand">
+                <img src="assets/app-icon.png" alt="" class="masthead__icon" width="34" height="34">
+                <span>
+                    <span class="masthead__name">AirReader</span>
+                    <span class="masthead__platform">for iPhone &amp; iPad</span>
+                </span>
+            </a>
+
+            <nav class="masthead__nav" aria-label="ページ内ナビゲーション">
+                <a href="#features" class="masthead__link">特徴</a>
+                <a href="#pro" class="masthead__link">AirReader Pro</a>
+                <a href="#screens" class="masthead__link">画面</a>
+                <a href="support.html" class="masthead__link">サポート</a>
+            </nav>
+
+            <a href="https://apps.apple.com/jp/app/airreader-%E8%A7%A3%E5%87%8D%E4%B8%8D%E8%A6%81%E3%81%AEzip-pdf%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6789732804" class="btn btn--primary btn--sm" target="_blank" rel="noopener">App Store</a>
         </div>
     </header>
 
     <main id="main">
         <section class="hero">
-            <div class="container hero__inner">
-                <div class="hero__copy">
-                    <h1 class="hero__title">AirReader</h1>
-                    <p class="hero__lead">
-                        iCloud DriveやUSBドライブのファイルを、コピーもインポートも不要で直接開く。
-                        読み終えればキャッシュは自動で消える、端末にやさしい漫画ビューアです。
-                    </p>
-                    <div class="hero__actions">
-                        <a href="https://apps.apple.com/jp/app/airreader-%E8%A7%A3%E5%87%8D%E4%B8%8D%E8%A6%81%E3%81%AEzip-pdf%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6789732804" class="pill pill--solid-dark" target="_blank" rel="noopener">App Storeでダウンロード</a>
+            <div class="container">
+                <p class="hero__eyebrow">
+                    <span class="hero__dot" aria-hidden="true"></span>
+                    iOS / iPadOS ネイティブ設計
+                </p>
+                <h1 class="hero__title">
+                    解凍なしで、<span class="hero__accent">そのまま開く。</span><br>
+                    閉じたら消える、軽やかな読書。
+                </h1>
+                <p class="hero__lead">
+                    iCloud Drive やクラウドストレージ、USBドライブのコミック・PDFを
+                    インポートも二重コピーもなしで即オープン。読み終えれば一時ファイルを自動で片づけ、端末の空き容量を守ります。
+                </p>
+
+                <div class="format-strip" aria-label="対応ファイル形式">
+                    <span class="format-chip">ZIP</span>
+                    <span class="format-chip">CBZ</span>
+                    <span class="format-chip">RAR</span>
+                    <span class="format-chip">CBR</span>
+                    <span class="format-chip">7z</span>
+                    <span class="format-chip">CB7</span>
+                    <span class="format-chip">PDF</span>
+                </div>
+
+                <div class="hero__actions">
+                    <a href="https://apps.apple.com/jp/app/airreader-%E8%A7%A3%E5%87%8D%E4%B8%8D%E8%A6%81%E3%81%AEzip-pdf%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6789732804" class="btn btn--primary btn--lg" target="_blank" rel="noopener">App Storeでダウンロード</a>
+                    <a href="#features" class="btn btn--glass btn--lg">機能を見る</a>
+                </div>
+
+                <div class="showcase">
+                    <div class="showcase__stage" data-reader-theme="light" id="heroStage">
+                        <div class="showcase__bezel">
+                            <img src="iPad_3.png" alt="AirReaderでiPad横向き見開き表示している読書画面" class="showcase__img">
+                        </div>
+                    </div>
+                    <div class="showcase__bar">
+                        <p class="showcase__caption">
+                            <strong>背景テーマ切替（無料）</strong> — 読書環境に合わせてライト・セピア・ダークを選べます
+                        </p>
+                        <div class="theme-switcher" role="group" aria-label="背景テーマのプレビュー切替">
+                            <button type="button" class="theme-btn" data-set-theme="light" aria-pressed="true">
+                                <span class="theme-swatch theme-swatch--light" aria-hidden="true"></span>ライト
+                            </button>
+                            <button type="button" class="theme-btn" data-set-theme="sepia" aria-pressed="false">
+                                <span class="theme-swatch theme-swatch--sepia" aria-hidden="true"></span>セピア
+                            </button>
+                            <button type="button" class="theme-btn" data-set-theme="dark" aria-pressed="false">
+                                <span class="theme-swatch theme-swatch--dark" aria-hidden="true"></span>ダーク
+                            </button>
+                        </div>
                     </div>
                 </div>
             </div>
         </section>
 
-        <section class="features">
-            <div class="container features__head">
-                <p class="eyebrow">Features</p>
-                <h2 class="features__title">4つの特徴</h2>
-                <p class="features__sub">軽さを支える、4つの工夫。</p>
-            </div>
-
-            <div class="container features__list">
-                <div class="feature-row">
-                    <span class="tag tag--blue">ファイル</span>
-                    <h3 class="feature-row__title">インポート不要</h3>
-                    <p class="feature-row__text">iCloud DriveやUSBドライブのファイルを直接開けます。アプリ内にコピーする手間も、容量も不要です。</p>
-                    <p class="feature-row__note"><span class="note-mark">※</span> 読み込み速度はファイルサイズや保存場所により変動します。</p>
+        <section class="section" id="features">
+            <div class="container">
+                <div class="section__head">
+                    <p class="section__eyebrow">Features</p>
+                    <h2 class="section__title">端末にやさしく、読むことに集中できる。</h2>
+                    <p class="section__sub">毎日のマンガ・資料読書を軽く快適にするための設計です。</p>
                 </div>
 
-                <div class="feature-row">
-                    <span class="tag tag--green">ストレージ</span>
-                    <h3 class="feature-row__title">端末に優しい</h3>
-                    <p class="feature-row__text">読書中のファイルのみを一時的にキャッシュ。閉じたら自動的に削除されるので、ストレージを圧迫しません。</p>
-                </div>
+                <div class="bento">
+                    <article class="bento-card bento-card--wide glass">
+                        <span class="bento-card__badge bento-card__badge--blue">解凍・インポート不要</span>
+                        <h3 class="bento-card__title">7形式を、選んだその場で即オープン</h3>
+                        <p class="bento-card__text">
+                            iCloud Drive、Google Drive などの「ファイル」対応クラウド、端末内、USBドライブからそのまま開けます。アプリ専用ライブラリへの取り込みや解凍作業は不要です。
+                        </p>
+                        <ul class="bento-card__list">
+                            <li>ZIP / CBZ / RAR / CBR / 7z / CB7 / PDF に対応</li>
+                            <li>ファイルごとに最後に読んだページを自動記憶</li>
+                        </ul>
+                        <p class="bento-card__note">※ 読み込み速度はファイルサイズや保存先・通信環境により変動します。</p>
+                    </article>
 
-                <div class="feature-row">
-                    <span class="tag tag--orange">広告</span>
-                    <h3 class="feature-row__title">読書中広告ゼロ</h3>
-                    <p class="feature-row__text">読書体験を損なわないよう、本を読んでいる間は広告を一切表示しません。</p>
-                </div>
+                    <article class="bento-card bento-card--narrow glass">
+                        <span class="bento-card__badge bento-card__badge--emerald">省ストレージ</span>
+                        <h3 class="bento-card__title">読んだら自動でクリーンアップ</h3>
+                        <p class="bento-card__text">
+                            読書中だけ一時領域に展開し、本を閉じると自動で削除。必要なときだけツールバーからワンタップで一時ファイルを削除することもできます。
+                        </p>
+                        <ul class="bento-card__list">
+                            <li>お気に入りの巻だけ「ダウンロードに保存」してオフライン読書にも対応</li>
+                        </ul>
+                    </article>
 
-                <div class="feature-row">
-                    <span class="tag tag--purple">表示</span>
-                    <h3 class="feature-row__title">読書スタイルに合わせた表示</h3>
-                    <p class="feature-row__text">iPadでは自動的に見開き表示、iPhoneでは1ページ表示に切り替わります。右開き・左開きの切り替えも設定から変更できます。</p>
+                    <article class="bento-card bento-card--narrow glass">
+                        <span class="bento-card__badge bento-card__badge--teal">没入感</span>
+                        <h3 class="bento-card__title">読書中の広告はゼロ</h3>
+                        <p class="bento-card__text">
+                            ページをめくっている最中にバナーやポップアップが割り込むことはありません。物語や資料にそのまま集中できます。
+                        </p>
+                    </article>
+
+                    <article class="bento-card bento-card--wide glass">
+                        <span class="bento-card__badge bento-card__badge--indigo">快適なビューア</span>
+                        <h3 class="bento-card__title">iPhone も iPad も、自然な見開きと操作感</h3>
+                        <p class="bento-card__text">
+                            iPhone は1ページ表示、iPad の横向きでは見開き表示に自動最適化。右開き・左開きの切り替え、横向き見開き用の「表紙を単ページ表示」、背景テーマ、ピンチズーム、外付けキーボードの矢印キー操作まで揃えています。
+                        </p>
+                    </article>
                 </div>
             </div>
         </section>
 
-        <section class="gallery">
-            <div class="container gallery__head">
-                <p class="eyebrow">Screens</p>
-                <h2 class="gallery__title">アプリ画面</h2>
+        <section class="section" id="pro">
+            <div class="container">
+                <div class="pro-panel">
+                    <div class="pro-panel__grid">
+                        <div>
+                            <span class="pro-pill">AirReader Pro</span>
+                            <h2 class="pro-panel__title">一度の購入でずっと使える、<br>買い切りアップグレード。</h2>
+                            <p class="pro-panel__lead">
+                                これまでの無料機能はそのままに、さらに快適な読書環境を求める方のための任意アップグレードです。サブスクリプションではありません。
+                            </p>
+                            <div class="pro-price-note">
+                                <strong>¥800</strong>
+                                <span>買い切り・ファミリー共有対応</span>
+                            </div>
+                        </div>
+
+                        <div class="pro-features">
+                            <div class="pro-feature">
+                                <h3 class="pro-feature__title">端末内 AI 高画質化（超解像）</h3>
+                                <p class="pro-feature__text">
+                                    低解像度のマンガや PDF の文字・線を端末内でくっきり鮮明に補正。画像が外部サーバーへ送信されることはありません。購入前に無料の Before / After プレビューで効果を試せます。
+                                </p>
+                            </div>
+                            <div class="pro-feature">
+                                <h3 class="pro-feature__title">アプリ内の広告を完全非表示</h3>
+                                <p class="pro-feature__text">
+                                    本を閉じたあとの広告も含め、アプリ内の広告をすべて非表示に。テンポよく次の巻へ移れます。
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
-            <div class="container gallery__grid">
-                <div class="float-card">
-                    <img src="iPad_1.png" alt="iPadのファイル一覧画面のスクリーンショット">
+        </section>
+
+        <section class="section" id="screens">
+            <div class="container">
+                <div class="section__head">
+                    <p class="section__eyebrow">Screens</p>
+                    <h2 class="section__title">迷わず使える、iOS ネイティブの画面。</h2>
+                    <p class="section__sub">使い慣れた「ファイル」アプリと同じ感覚で操作できます。</p>
                 </div>
-                <div class="float-card">
-                    <img src="iPad_2.png" alt="iPadでキャッシュ削除を確認するダイアログのスクリーンショット">
+
+                <div class="gallery-grid">
+                    <figure class="screen-card glass">
+                        <div class="screen-card__frame">
+                            <img src="iPad_1.png" alt="iPadのファイル一覧画面のスクリーンショット" loading="lazy">
+                        </div>
+                        <figcaption class="screen-card__caption">標準ファイルブラウザ</figcaption>
+                        <p class="screen-card__sub">iCloud Drive や外部ドライブからタップひとつで開く</p>
+                    </figure>
+
+                    <figure class="screen-card glass">
+                        <div class="screen-card__frame">
+                            <img src="iPad_2.png" alt="iPadでキャッシュ削除を確認するダイアログのスクリーンショット" loading="lazy">
+                        </div>
+                        <figcaption class="screen-card__caption">容量が見えるキャッシュ管理</figcaption>
+                        <p class="screen-card__sub">自動削除に加え、いつでもワンタップでクリーンアップ</p>
+                    </figure>
+
+                    <figure class="screen-card glass">
+                        <div class="screen-card__frame">
+                            <img src="iPad_3.png" alt="iPadで漫画を見開き表示しているスクリーンショット" loading="lazy">
+                        </div>
+                        <figcaption class="screen-card__caption">クリーンな見開きビューア</figcaption>
+                        <p class="screen-card__sub">右開き・左開き・表紙単ページ表示・背景テーマ対応</p>
+                    </figure>
                 </div>
-                <div class="float-card">
-                    <img src="iPad_3.png" alt="iPadで漫画を見開き表示しているスクリーンショット">
-                </div>
+
+                <p class="gallery-credit">
+                    「ブラックジャックによろしく」 佐藤秀峰<br>
+                    Give My Regards to Black Jack / SHUHO SATO
+                </p>
             </div>
-            <p class="container gallery__credit">
-                「ブラックジャックによろしく」 佐藤秀峰<br>
-                Give My Regards to Black Jack / SHUHO SATO
-            </p>
         </section>
     </main>
 
     <footer class="closing">
         <div class="container">
-            <p class="eyebrow eyebrow--on-brand">AirReader</p>
-            <h2 class="closing__title">今日から、軽やかな読書を。</h2>
-            <p class="closing__lead">インポート不要、広告ゼロ、ストレージにやさしい。</p>
-            <a href="https://apps.apple.com/jp/app/airreader-%E8%A7%A3%E5%87%8D%E4%B8%8D%E8%A6%81%E3%81%AEzip-pdf%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6789732804" class="pill pill--solid-light" target="_blank" rel="noopener">App Storeでダウンロード</a>
-
-            <div class="closing__links">
-                <a href="support.html">サポート</a>
-                <span class="closing__divider">|</span>
-                <a href="privacy-policy.html">プライバシーポリシー</a>
-                <span class="closing__divider">|</span>
-                <button type="button" class="link-button" data-email-link>お問い合わせ</button>
+            <div class="closing__card">
+                <img src="assets/app-icon.png" alt="" class="closing__icon" width="64" height="64">
+                <h2 class="closing__title">今日から、軽やかな読書を。</h2>
+                <p class="closing__lead">解凍不要、読書中広告ゼロ、端末の空き容量にやさしい。</p>
+                <a href="https://apps.apple.com/jp/app/airreader-%E8%A7%A3%E5%87%8D%E4%B8%8D%E8%A6%81%E3%81%AEzip-pdf%E3%83%AA%E3%83%BC%E3%83%80%E3%83%BC/id6789732804" class="btn btn--primary btn--lg" target="_blank" rel="noopener">App Storeでダウンロード</a>
             </div>
-            <p class="closing__copyright">&copy; 2026 AirReader. All rights reserved.</p>
+
+            <div class="footer-meta">
+                <div class="footer-links">
+                    <a href="support.html">サポート</a>
+                    <a href="privacy-policy.html">プライバシーポリシー</a>
+                    <button type="button" class="link-button" data-email-link>お問い合わせ</button>
+                </div>
+                <p>&copy; 2026 AirReader. All rights reserved.</p>
+            </div>
         </div>
     </footer>
 
+    <script>
+        (function () {
+            var stage = document.getElementById('heroStage');
+            var buttons = document.querySelectorAll('[data-set-theme]');
+            if (!stage || !buttons.length) return;
+            buttons.forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    var theme = btn.getAttribute('data-set-theme');
+                    stage.setAttribute('data-reader-theme', theme);
+                    buttons.forEach(function (b) {
+                        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+                    });
+                });
+            });
+        })();
+    </script>
     <script src="contact.js" defer></script>
 </body>
 </html>

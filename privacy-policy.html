@@ -1,162 +1,179 @@
-<!--
-    NOTE: このファイルはテンプレートです。法的助言ではありません。
-    公開前に必ず内容を確認し、実際の状況に合わせて更新してください。
-    特に「最終更新日」「連絡先メールアドレス」「利用する第三者サービス」は要確認です。
--->
 <!DOCTYPE html>
 <html lang="ja">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AirReader プライバシーポリシー - 収集する情報、広告配信（Google AdMob）、トラッキングに関する説明。">
+    <meta name="description" content="AirReader プライバシーポリシー - 収集する情報、Google AdMob、Firebase Analytics / Crashlytics、端末内ファイル処理に関する説明。">
     <title>プライバシーポリシー - AirReader</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="apple-touch-icon" href="assets/app-icon.png">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
     <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
 
     <header class="masthead">
-        <div class="container masthead__inner">
-            <a href="index.html" class="masthead__logo">AirReader<span>for iPhone &amp; iPad</span></a>
+        <div class="masthead__bar">
+            <a href="index.html" class="masthead__brand">
+                <img src="assets/app-icon.png" alt="" class="masthead__icon" width="34" height="34">
+                <span>
+                    <span class="masthead__name">AirReader</span>
+                    <span class="masthead__platform">for iPhone &amp; iPad</span>
+                </span>
+            </a>
             <a href="index.html" class="masthead__back">← ホームに戻る</a>
         </div>
     </header>
 
-    <div class="page-content" id="main">
-        <h1>プライバシーポリシー</h1>
-        <!-- TODO: 公開前に最終更新日を確認・更新してください -->
-        <p class="page-meta">最終更新日: 2026年8月22日</p>
+    <main id="main" class="doc-shell">
+        <div class="container">
+            <article class="doc-card glass">
+                <h1>プライバシーポリシー</h1>
+                <p class="doc-meta">最終更新日: 2026年12月6日</p>
 
-        <h2>1. はじめに</h2>
-        <p>
-            AirReader（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めています。
-            本プライバシーポリシーは、本アプリがどのような情報を収集し、どのように使用するかを説明するものです。
-        </p>
-        <p>
-            <strong>対象地域について:</strong> 本アプリは、欧州経済領域（EEA）・英国・スイスを除く地域
-            （日本、アメリカ合衆国、カナダ、オーストラリア等）のユーザーを対象として配信しています。
-            欧州経済領域（EEA）・英国・スイスからのご利用は現時点では想定しておらず、
-            これらの地域の法令（GDPR等）への対応は行っておりません。対象地域は今後変更される場合があります。
-        </p>
+                <h2>1. はじめに</h2>
+                <p>
+                    AirReader（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めています。
+                    本プライバシーポリシーは、本アプリがどのような情報を収集し、どのように使用するかを説明するものです。
+                </p>
+                <p>
+                    <strong>対象地域について:</strong> 本アプリは、欧州経済領域（EEA）・英国・スイスを除く地域
+                    （日本、アメリカ合衆国、カナダ、オーストラリア等）のユーザーを対象として配信しています。
+                    欧州経済領域（EEA）・英国・スイスからのご利用は現時点では想定しておらず、
+                    これらの地域の法令（GDPR等）への対応は行っておりません。対象地域は今後変更される場合があります。
+                </p>
 
-        <h2>2. 収集する情報</h2>
+                <h2>2. 収集する情報</h2>
 
-        <h3>2.1 アプリ内で保存される情報</h3>
-        <p>本アプリは、以下の情報をお使いの端末内にのみ保存します（外部サーバーへの送信は行いません）：</p>
-        <ul>
-            <li>読書履歴（読んだ本の冊数）</li>
-            <li>最後に読んだページの位置情報</li>
-            <li>読書方向の設定（右開き/左開き）</li>
-            <li>初回起動フラグ</li>
-        </ul>
-        <p>これらの情報は、快適な読書体験を提供するためにのみ使用され、開発者が取得することはありません。</p>
+                <h3>2.1 アプリ内で保存される情報（端末内のみ）</h3>
+                <p>本アプリは、以下の情報をお使いの端末内にのみ保存します（外部サーバーへの送信は行いません）：</p>
+                <ul>
+                    <li>読書履歴（読んだ本の冊数・最後に読んだページの位置情報）</li>
+                    <li>読書設定（右開き/左開き、背景テーマ、表紙の単ページ表示、AI高画質化のオン/オフ）</li>
+                    <li>ユーザーが明示的に「ダウンロードに保存」したオフライン読書用ファイル</li>
+                    <li>初回起動フラグ</li>
+                </ul>
+                <p>これらの情報は、快適な読書体験を提供するためにのみ使用され、開発者が取得することはありません。</p>
 
-        <h3>2.2 広告配信のための情報収集</h3>
-        <p>本アプリは、Google AdMobを使用して広告を配信しています。AdMobは以下の情報を収集する場合があります：</p>
-        <ul>
-            <li>広告識別子（IDFA/広告ID）</li>
-            <li>端末情報（OS、端末モデル、画面サイズなど）</li>
-            <li>広告表示・クリックに関する情報</li>
-            <li>おおよその位置情報（IPアドレスベース）</li>
-        </ul>
-        <p>
-            これらの情報は、GoogleおよびGoogle広告パートナーによって収集・利用されます。
-            詳細は<a href="https://policies.google.com/privacy" target="_blank">Googleのプライバシーポリシー</a>および
-            <a href="https://policies.google.com/technologies/ads" target="_blank">Google広告技術</a>をご確認ください。
-        </p>
+                <h3>2.2 広告配信のための情報収集（Google AdMob）</h3>
+                <p>無料版の本アプリは、Google AdMob を使用して広告を配信しています（AirReader Pro 購入後は広告を一切読み込み・表示しません）。AdMob は以下の情報を収集する場合があります：</p>
+                <ul>
+                    <li>広告識別子（IDFA / 広告ID）</li>
+                    <li>端末情報（OS、端末モデル、画面サイズなど）</li>
+                    <li>広告表示・クリックに関する情報</li>
+                    <li>おおよその位置情報（IPアドレスベース）</li>
+                </ul>
+                <p>
+                    詳細は<a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google のプライバシーポリシー</a>および
+                    <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener">Google 広告技術</a>をご確認ください。
+                </p>
 
-        <h3>2.3 ファイルへのアクセス</h3>
-        <p>
-            本アプリは、ユーザーが選択したPDFファイルまたはZIPファイルを読み込みます。
-            これらのファイルは一時的に端末内にコピーされ、読書終了時に自動的に削除されます。
-            <strong>ファイルの内容が外部に送信されることは一切ありません。</strong>
-        </p>
+                <h3>2.3 利用状況分析・クラッシュ解析（Firebase）</h3>
+                <p>本アプリは、品質向上および不具合の早期修正のため、Google LLC が提供する Firebase Analytics および Firebase Crashlytics を使用しています。以下の情報が匿名化された状態で収集される場合があります（ユーザー個人を特定する情報には関連付けられません）：</p>
+                <ul>
+                    <li>アプリの利用状況・操作イベント（機能の利用頻度、画面遷移など）</li>
+                    <li>クラッシュログおよび診断・パフォーマンス情報（OSバージョン、端末モデル、エラー発生時の技術情報）</li>
+                </ul>
+                <p>
+                    ユーザーが閲覧するファイル名やファイル内容がこれらの分析サービスへ送信されることはありません。
+                    詳細は<a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">Firebase のプライバシーとセキュリティ</a>をご確認ください。
+                </p>
 
-        <h2>3. 情報の利用目的</h2>
-        <p>収集した情報は、以下の目的でのみ使用されます：</p>
-        <ul>
-            <li>アプリの機能提供（読書位置の記憶、設定の保持）</li>
-            <li>広告の配信（アプリ運営の収益化のため）</li>
-            <li>アプリの改善・バグ修正</li>
-        </ul>
+                <h3>2.4 ファイルへのアクセスおよび端末内処理</h3>
+                <p>
+                    本アプリは、ユーザーが選択した ZIP / CBZ / RAR / CBR / 7z / CB7 / PDF ファイルを読み込みます。
+                    一時ファイルは読書終了時に自動的に削除され、AI 高画質化機能も含めてすべての画像処理は端末内で完結します。
+                    <strong>ファイルの内容や画像データが外部サーバーへ送信されることは一切ありません。</strong>
+                </p>
 
-        <h2>4. 第三者への情報提供</h2>
-        <p>本アプリは、以下の第三者サービスを利用しています：</p>
+                <h2>3. 情報の利用目的</h2>
+                <p>収集した情報は、以下の目的でのみ使用されます：</p>
+                <ul>
+                    <li>アプリの機能提供（読書位置の記憶、設定の保持、オフライン保存）</li>
+                    <li>広告の配信（無料版の運営維持のため）</li>
+                    <li>アプリの利用状況の把握、品質改善、クラッシュ修正</li>
+                </ul>
 
-        <h3>4.1 Google AdMob（広告配信）</h3>
-        <ul>
-            <li>提供元: Google LLC（米国法人）</li>
-            <li>目的: 広告配信</li>
-            <li>プライバシーポリシー: <a href="https://policies.google.com/privacy" target="_blank">https://policies.google.com/privacy</a></li>
-            <li>広告技術について: <a href="https://policies.google.com/technologies/ads" target="_blank">https://policies.google.com/technologies/ads</a></li>
-        </ul>
-        <p>
-            Google LLCは米国に所在する事業者です。本アプリは、個人情報保護法に基づき、外国にある第三者へ情報を
-            提供する場合があることをここに開示します。Google社は同社のプライバシーポリシーおよび業界標準の
-            データ保護体制に基づき情報を取り扱います。
-        </p>
-        <p>
-            上記以外の第三者に、ユーザーの個人情報を販売、貸与、共有することはありません。
-        </p>
+                <h2>4. 第三者への情報提供</h2>
+                <p>本アプリは、以下の第三者サービスを利用しています：</p>
 
-        <h2>5. トラッキングの拒否について</h2>
-        <p>
-            iOS 14.5以降では、App Tracking Transparency（ATT）により、トラッキングの許可・拒否を選択できます。
-            本アプリは初回起動時に許可を求めますが、拒否した場合でも全機能をご利用いただけます（パーソナライズされない広告が表示されます）。
-        </p>
-        <p>設定は以下の手順で変更できます：</p>
-        <ul>
-            <li>設定アプリ → プライバシーとセキュリティ → トラッキング → AirReader</li>
-        </ul>
+                <h3>4.1 Google AdMob / Firebase（Google LLC・米国法人）</h3>
+                <ul>
+                    <li>提供元: Google LLC（米国法人）</li>
+                    <li>目的: 広告配信（AdMob）、利用状況分析およびクラッシュ解析（Firebase Analytics / Crashlytics）</li>
+                    <li>プライバシーポリシー: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">https://policies.google.com/privacy</a></li>
+                    <li>Firebase プライバシー情報: <a href="https://firebase.google.com/support/privacy" target="_blank" rel="noopener">https://firebase.google.com/support/privacy</a></li>
+                </ul>
+                <p>
+                    Google LLC は米国に所在する事業者です。本アプリは、個人情報保護法に基づき、外国にある第三者へ情報を
+                    提供する場合があることをここに開示します。Google 社は同社のプライバシーポリシーおよび業界標準の
+                    データ保護体制に基づき情報を取り扱います。
+                </p>
+                <p>
+                    上記以外の第三者に、ユーザーの個人情報を販売、貸与、共有することはありません。
+                </p>
 
-        <h2>6. データの保存期間</h2>
-        <ul>
-            <li>アプリ内保存データ: アプリを削除するまで端末内に保存されます</li>
-            <li>一時ファイル: 読書終了時に自動削除されます</li>
-            <li>広告関連データ: Google AdMobのポリシーに従います</li>
-        </ul>
+                <h2>5. トラッキングの拒否について</h2>
+                <p>
+                    iOS 14.5 以降では、App Tracking Transparency（ATT）により、トラッキングの許可・拒否を選択できます。
+                    本アプリは初回起動時に許可を求めますが、拒否した場合でもすべての機能をご利用いただけます（パーソナライズされない広告が表示されます）。
+                </p>
+                <p>設定は以下の手順でいつでも変更できます：</p>
+                <ul>
+                    <li>設定アプリ → プライバシーとセキュリティ → トラッキング → AirReader</li>
+                </ul>
 
-        <h2>7. セキュリティ</h2>
-        <p>
-            本アプリは、ユーザーのデータを保護するため、iOSのサンドボックス機能を利用しています。
-            ただし、端末の紛失・盗難による情報漏洩については、開発者は責任を負いかねます。
-            端末にパスコードやFace ID/Touch IDを設定することを推奨します。
-        </p>
+                <h2>6. データの保存期間</h2>
+                <ul>
+                    <li>アプリ内保存データ・ダウンロード済みファイル: ユーザーが削除するか、アプリを削除するまで端末内に保存されます</li>
+                    <li>一時ファイル: 読書終了時に自動削除されます</li>
+                    <li>広告・分析関連データ: Google LLC（AdMob / Firebase）のポリシーに従います</li>
+                </ul>
 
-        <h2>8. 子供のプライバシー</h2>
-        <p>
-            本アプリは13歳未満の子供を対象としていません。
-            13歳未満の方が本アプリを使用する場合は、保護者の同意が必要です。
-        </p>
+                <h2>7. セキュリティ</h2>
+                <p>
+                    本アプリは、ユーザーのデータを保護するため、iOS のサンドボックス機能を利用しています。
+                    ただし、端末の紛失・盗難による情報漏洩については、開発者は責任を負いかねます。
+                    端末にパスコードや Face ID / Touch ID を設定することを推奨します。
+                </p>
 
-        <h2>9. 準拠法・対象地域</h2>
-        <p>
-            本プライバシーポリシーは、日本法（個人情報の保護に関する法律を含む）に準拠して解釈されます。
-            本アプリは前述（「1. はじめに」）のとおり欧州経済領域（EEA）・英国・スイスのユーザーを
-            対象としていないため、GDPR等、これらの地域の法令に基づく事業者向け義務には対応していません。
-            対象地域を変更する場合は、本ポリシーを適宜更新します。
-        </p>
-        <p>
-            個人情報の取扱いに関するご相談は本ページ「11. お問い合わせ」の連絡先のほか、
-            個人情報保護委員会（<a href="https://www.ppc.go.jp/" target="_blank">https://www.ppc.go.jp/</a>）にもご相談いただけます。
-        </p>
+                <h2>8. 子供のプライバシー</h2>
+                <p>
+                    本アプリは 13 歳未満の子供を対象としていません。
+                    13 歳未満の方が本アプリを使用する場合は、保護者の同意が必要です。
+                </p>
 
-        <h2>10. プライバシーポリシーの変更</h2>
-        <p>
-            本プライバシーポリシーは、法令の変更やサービス内容の変更に伴い、予告なく変更される場合があります。
-            変更後のプライバシーポリシーは、本ページに掲載された時点で効力を生じるものとします。
-        </p>
+                <h2>9. 準拠法・対象地域</h2>
+                <p>
+                    本プライバシーポリシーは、日本法（個人情報の保護に関する法律を含む）に準拠して解釈されます。
+                    本アプリは前述（「1. はじめに」）のとおり欧州経済領域（EEA）・英国・スイスのユーザーを
+                    対象としていないため、GDPR 等、これらの地域の法令に基づく事業者向け義務には対応していません。
+                    対象地域を変更する場合は、本ポリシーを適宜更新します。
+                </p>
+                <p>
+                    個人情報の取扱いに関するご相談は本ページ「11. お問い合わせ」の連絡先のほか、
+                    個人情報保護委員会（<a href="https://www.ppc.go.jp/" target="_blank" rel="noopener">https://www.ppc.go.jp/</a>）にもご相談いただけます。
+                </p>
 
-        <h2>11. お問い合わせ</h2>
-        <p>
-            本プライバシーポリシーに関するご質問・ご意見は、下記のボタンからお問い合わせください。
-        </p>
-        <p>
-            <button type="button" class="link-button" data-email-link>メールでお問い合わせ</button>
-        </p>
+                <h2>10. プライバシーポリシーの変更</h2>
+                <p>
+                    本プライバシーポリシーは、法令の変更やサービス内容の変更に伴い、予告なく変更される場合があります。
+                    変更後のプライバシーポリシーは、本ページに掲載された時点で効力を生じるものとします。
+                </p>
 
-        <a href="index.html" class="back-link">← ホームに戻る</a>
-    </div>
+                <h2>11. お問い合わせ</h2>
+                <p>
+                    本プライバシーポリシーに関するご質問・ご意見は、下記のボタンからお問い合わせください。
+                </p>
+                <p>
+                    <button type="button" class="btn btn--glass" data-email-link>メールでお問い合わせ</button>
+                </p>
+
+                <a href="index.html" class="back-link">← ホームに戻る</a>
+            </article>
+        </div>
+    </main>
+
     <script src="contact.js" defer></script>
 </body>
 </html>

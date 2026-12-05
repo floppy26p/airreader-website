@@ -3,81 +3,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="AirReader サポート - よくある質問と問い合わせ先">
+    <meta name="description" content="AirReader サポート - 対応形式、キャッシュ削除、オフライン保存、AirReader Pro に関するよくある質問と問い合わせ先。">
     <title>サポート - AirReader</title>
-    <link rel="stylesheet" href="style.css?v=2">
+    <link rel="icon" type="image/png" href="assets/app-icon.png">
+    <link rel="apple-touch-icon" href="assets/app-icon.png">
+    <link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
     <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
 
     <header class="masthead">
-        <div class="container masthead__inner">
-            <a href="index.html" class="masthead__logo">AirReader<span>for iPhone &amp; iPad</span></a>
+        <div class="masthead__bar">
+            <a href="index.html" class="masthead__brand">
+                <img src="assets/app-icon.png" alt="" class="masthead__icon" width="34" height="34">
+                <span>
+                    <span class="masthead__name">AirReader</span>
+                    <span class="masthead__platform">for iPhone &amp; iPad</span>
+                </span>
+            </a>
             <a href="index.html" class="masthead__back">← ホームに戻る</a>
         </div>
     </header>
 
-    <div class="page-content" id="main">
-        <h1>サポート</h1>
-        <p class="page-lede">AirReaderに関するよくある質問と問い合わせ先をご案内します。</p>
+    <main id="main" class="doc-shell">
+        <div class="container">
+            <article class="doc-card glass">
+                <h1>サポート</h1>
+                <p class="doc-lede">AirReader に関するよくある質問と、お問い合わせ先をご案内します。</p>
 
-        <h2>よくある質問（FAQ）</h2>
+                <h2>よくある質問（FAQ）</h2>
 
-        <div class="faq-item">
-            <div class="faq-q"><span class="faq-tag">Q1.</span> ファイルはどこに保存されますか？</div>
-            <div class="faq-a">
-                AirReaderは、ユーザーが選択したファイル（PDFやZIP）を直接開きます。ファイルはアプリ内にコピー・保存されず、
-                iCloud DriveやUSBドライブなど、元の保存場所から直接読み込まれます。読書中のみ、端末の一時フォルダに
-                キャッシュが作成されますが、本を閉じると自動的に削除されます。
-            </div>
+                <div class="faq-list">
+                    <details class="faq-item" open>
+                        <summary>Q1. 対応しているファイル形式は何ですか？</summary>
+                        <div class="faq-item__body">
+                            AirReader は以下の 7 形式に対応しています：
+                            <ul>
+                                <li><strong>ZIP / CBZ</strong>（画像アーカイブ・コミック形式）</li>
+                                <li><strong>RAR / CBR</strong>（RAR 圧縮コミック形式）</li>
+                                <li><strong>7z / CB7</strong>（7-Zip 圧縮コミック形式）</li>
+                                <li><strong>PDF</strong>（電子書籍・ドキュメント）</li>
+                            </ul>
+                            アーカイブ内の画像は自動的に検出・並び替えされ、コミックとして快適に表示されます。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Q2. ファイルはどこに保存されますか？オフラインでも読めますか？</summary>
+                        <div class="faq-item__body">
+                            通常、AirReader は選択したファイルを iCloud Drive やクラウドストレージ、USBドライブなど元の場所から直接開きます。読書中のみ一時キャッシュが作成され、本を閉じると自動で削除されます。<br>
+                            移動中などオフラインで読みたい本だけ、ファイルの長押しメニューから <strong>「ダウンロードに保存」</strong> を選ぶことで端末内に保存できます（右上のダウンロードボタンからいつでも閲覧・削除できます）。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Q3. AirReader Pro（買い切り）とは何ですか？機種変更時は復元できますか？</summary>
+                        <div class="faq-item__body">
+                            <strong>AirReader Pro</strong> は一度の購入でずっと使える買い切りアップグレードです（サブスクリプションではありません）。購入すると以下の機能が解放されます：
+                            <ul>
+                                <li>アプリ内の広告をすべて非表示</li>
+                                <li>端末内 AI 高画質化（超解像）で低解像度コミックや PDF をくっきり補正</li>
+                            </ul>
+                            購入前に無料の Before / After プレビューで効果をお試しいただけます。機種変更や再インストール時は、アプリ内の「購入を復元」から同じ Apple Account で無料で復元できます（ファミリー共有にも対応しています）。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Q4. 一時ファイルが残ってしまった場合、どうすれば削除できますか？</summary>
+                        <div class="faq-item__body">
+                            通常は本を閉じる際に自動で削除されますが、アプリが予期せず終了した場合などに一時ファイルが残ることがあります。その場合は、ホーム画面右上の <strong>「消しゴムアイコン（一時ファイルを削除）」</strong> をタップすると、現在のキャッシュ容量を確認したうえで一括削除できます。
+                        </div>
+                    </details>
+
+                    <details class="faq-item">
+                        <summary>Q5. クラウドストレージからの読み込みが遅い場合は？</summary>
+                        <div class="faq-item__body">
+                            読み込み速度はファイルサイズ、通信環境、クラウドサービス側の応答によって変動します。特に以下の点をご確認ください：
+                            <ul>
+                                <li>iCloud Drive や Google Drive 上の大容量ファイルは、初回ダウンロードに時間がかかることがあります</li>
+                                <li>繰り返し読む本や大容量ファイルは、長押しメニューの「ダウンロードに保存」で端末内に保存しておくと瞬時に開けます</li>
+                                <li>端末のストレージ空き容量が少ない場合、展開処理が遅くなることがあります</li>
+                            </ul>
+                        </div>
+                    </details>
+                </div>
+
+                <div class="contact-box">
+                    <h3>その他のお問い合わせ</h3>
+                    <p>
+                        上記で解決しない問題や、ご意見・ご要望がございましたら、<br>
+                        下記のボタンからお気軽にお問い合わせください。
+                    </p>
+                    <button type="button" class="btn btn--primary" data-email-link>メールでお問い合わせ</button>
+                </div>
+
+                <a href="index.html" class="back-link">← ホームに戻る</a>
+            </article>
         </div>
+    </main>
 
-        <div class="faq-item">
-            <div class="faq-q"><span class="faq-tag">Q2.</span> 一時ファイルが残ってしまった場合、どうすれば削除できますか？</div>
-            <div class="faq-a">
-                通常は本を閉じる際に自動的に削除されますが、アプリが予期せず終了した場合など、一時ファイルが残ることがあります。
-                その場合は、ホーム画面（ファイル選択画面）の右上にある「消しゴムアイコン」をタップすることで、
-                手動で一時キャッシュを一括削除できます。削除前に現在のキャッシュサイズが表示されます。
-            </div>
-        </div>
-
-        <div class="faq-item">
-            <div class="faq-q"><span class="faq-tag">Q3.</span> 対応しているファイル形式は何ですか？</div>
-            <div class="faq-a">
-                AirReaderは以下のファイル形式に対応しています：
-                <ul>
-                    <li><strong>PDF形式</strong> - 電子書籍や文書ファイル</li>
-                    <li><strong>ZIP形式</strong> - 画像ファイル（JPEG、PNG等）を含むZIPアーカイブ</li>
-                </ul>
-                ZIPファイル内の画像は自動的に検出・並び替えされ、コミックとして表示されます。
-            </div>
-        </div>
-
-        <div class="faq-item">
-            <div class="faq-q"><span class="faq-tag">Q4.</span> 読み込み速度が遅い場合はどうすればよいですか？</div>
-            <div class="faq-a">
-                ファイルの読み込み速度は、ファイルサイズ、端末の性能、保存場所（iCloud Drive、USBドライブ等）、
-                ネットワーク環境（iCloud Driveの場合）によって変動します。特に以下の点をご確認ください：
-                <ul>
-                    <li>iCloud Driveに保存されたファイルは、ダウンロード完了まで時間がかかることがあります</li>
-                    <li>大容量のZIPファイル（数百MB以上）は、解凍に時間を要します</li>
-                    <li>端末のストレージ空き容量が少ない場合、処理が遅くなることがあります</li>
-                </ul>
-                可能であれば、ローカルストレージまたは高速なUSBドライブに保存したファイルをご利用ください。
-            </div>
-        </div>
-
-        <div class="contact-box">
-            <h3>その他のお問い合わせ</h3>
-            <p>
-                上記で解決しない問題や、ご意見・ご要望がございましたら、<br>
-                下記のボタンからお気軽にお問い合わせください。
-            </p>
-            <button type="button" class="pill" data-email-link>メールでお問い合わせ</button>
-        </div>
-
-        <a href="index.html" class="back-link">← ホームに戻る</a>
-    </div>
     <script src="contact.js" defer></script>
 </body>
 </html>
