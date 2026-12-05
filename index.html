@@ -7,7 +7,7 @@
     <title>AirReader - 解凍不要のコミック＆ドキュメントリーダー</title>
     <link rel="icon" type="image/png" href="assets/app-icon.png">
     <link rel="apple-touch-icon" href="assets/app-icon.png">
-    <link rel="stylesheet" href="style.css?v=3">
+    <link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
     <a class="skip-link" href="#main">メインコンテンツへスキップ</a>
@@ -65,27 +65,7 @@
                 </div>
 
                 <div class="showcase">
-                    <div class="showcase__stage" data-reader-theme="light" id="heroStage">
-                        <div class="showcase__bezel">
-                            <img src="iPad_3.png" alt="AirReaderでiPad横向き見開き表示している読書画面" class="showcase__img">
-                        </div>
-                    </div>
-                    <div class="showcase__bar">
-                        <p class="showcase__caption">
-                            <strong>背景テーマ切替（無料）</strong> — 読書環境に合わせてライト・セピア・ダークを選べます
-                        </p>
-                        <div class="theme-switcher" role="group" aria-label="背景テーマのプレビュー切替">
-                            <button type="button" class="theme-btn" data-set-theme="light" aria-pressed="true">
-                                <span class="theme-swatch theme-swatch--light" aria-hidden="true"></span>ライト
-                            </button>
-                            <button type="button" class="theme-btn" data-set-theme="sepia" aria-pressed="false">
-                                <span class="theme-swatch theme-swatch--sepia" aria-hidden="true"></span>セピア
-                            </button>
-                            <button type="button" class="theme-btn" data-set-theme="dark" aria-pressed="false">
-                                <span class="theme-swatch theme-swatch--dark" aria-hidden="true"></span>ダーク
-                            </button>
-                        </div>
-                    </div>
+                    <img src="iPad_3.png" alt="AirReaderでiPad横向き見開き表示している読書画面" class="showcase__img">
                 </div>
             </div>
         </section>
@@ -239,22 +219,6 @@
         </div>
     </footer>
 
-    <script>
-        (function () {
-            var stage = document.getElementById('heroStage');
-            var buttons = document.querySelectorAll('[data-set-theme]');
-            if (!stage || !buttons.length) return;
-            buttons.forEach(function (btn) {
-                btn.addEventListener('click', function () {
-                    var theme = btn.getAttribute('data-set-theme');
-                    stage.setAttribute('data-reader-theme', theme);
-                    buttons.forEach(function (b) {
-                        b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
-                    });
-                });
-            });
-        })();
-    </script>
     <script src="contact.js" defer></script>
 </body>
 </html>
